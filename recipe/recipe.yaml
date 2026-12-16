@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.1"
+  version: "0.4.0"
 
 package:
   name: pixi-pfx
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/prefix-dev/pixi-pfx/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2574ee937821af5a645634631610cf92d5cf64981f67c8f47e9547aa26df9c82
+  sha256: a19a1b90bcc4fef6d5b571cfc2162bc42cd6871da9db346bb7ce0df20bfcb45a
 
 build:
   number: 0
